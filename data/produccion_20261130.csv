@@ -1,0 +1,5 @@
+orden,id,nro,inicio,maquina,hora_inicio,turno,persona,estilo,hilo,titulo,lote,nro_madeja,metros_a_urdir,metros_producidos,fecha_fin,fecha_fin_hora,fecha,roturas,IRMM
+1,551006,551006,,URDIDORA # 01,,,"Hector, MONTILLA",INDIGO OSCURO DARK BLUE,,6.55 Urd,4006,3,,11500,,,20261130,6,1.508
+2,551007,551007,,URDIDORA # 01,,,"Hector, MONTILLA",INDIGO OSCURO DARK BLUE,,6.55 Urd,4006,4,,16200,,,20261130,6,1.070
+3,551008,551008,,URDIDORA # 01,,,"Hector, MONTILLA",INDIGO OSCURO DARK BLUE,,6.55 Urd,4006,5,,16200,,,20261130,7,1.249
+4,551009,551009,,URDIDORA # 01,,,"Hector, MONTILLA",INDIGO OSCURO DARK BLUE,,6.55 Urd,4006,6,,13000,,,20261130,15,3.335

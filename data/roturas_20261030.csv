@@ -1,0 +1,13 @@
+maquina,tipo_rotura,cantidad,fecha
+URDIDORA # 02,Moña,19,20261030
+URDIDORA # 02,Interferencia manipulacion,8,20261030
+URDIDORA # 02,Queso picado externo,7,20261030
+URDIDORA # 02,Interferencia entre hilos,7,20261030
+URDIDORA # 02,Queso picado interno (OE),3,20261030
+URDIDORA # 02,interferencia queso caido,1,20261030
+URDIDORA # 02,Empalme (OE),1,20261030
+URDIDORA # 02,Hilos sueltos,22,20261030
+URDIDORA # 04,Interferencia entre hilos,3,20261030
+URDIDORA # 04,Interferencia manipulacion,2,20261030
+URDIDORA # 04,Queso picado interno (OE),1,20261030
+URDIDORA # 04,Hilos sueltos,4,20261030
