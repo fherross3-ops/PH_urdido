@@ -1,7 +1,14 @@
 maquina,tipo_rotura,cantidad,fecha
-URDIDORA # 04,Interferencia entre hilos,19,20261203
-URDIDORA # 04,Moña,7,20261203
+URDIDORA # 03,Moña,25,20261203
+URDIDORA # 03,Interferencia entre antibalon,6,20261203
+URDIDORA # 03,Queso picado interno (OE),6,20261203
+URDIDORA # 03,Interferencia entre hilos,4,20261203
+URDIDORA # 03,Interferencia entre quesos,2,20261203
+URDIDORA # 03,Hilos sueltos,8,20261203
+URDIDORA # 04,Interferencia entre hilos,30,20261203
+URDIDORA # 04,Moña,25,20261203
+URDIDORA # 04,Interferencia entre quesos,8,20261203
+URDIDORA # 04,Interferencia entre automatico,5,20261203
 URDIDORA # 04,Queso picado interno (OE),5,20261203
-URDIDORA # 04,Interferencia entre quesos,2,20261203
 URDIDORA # 04,Interferencia manipulacion,1,20261203
-URDIDORA # 04,Hilos sueltos,7,20261203
+URDIDORA # 04,Hilos sueltos,19,20261203
