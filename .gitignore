@@ -12,4 +12,4 @@ __pycache__/
 # Archivos basura o descargas viejas
 *.zip
 PH_urdido-main/
-netlify/
+# netlify/
