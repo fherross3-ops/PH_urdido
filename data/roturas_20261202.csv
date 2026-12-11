@@ -2,8 +2,8 @@ maquina,tipo_rotura,cantidad,fecha
 URDIDORA # 03,Queso picado interno (OE),13,20261202
 URDIDORA # 03,Moña,6,20261202
 URDIDORA # 03,Interferencia entre hilos,3,20261202
-URDIDORA # 03,Interferencia entre antibalon,1,20261202
 URDIDORA # 03,Cola o reserva,1,20261202
+URDIDORA # 03,Interferencia entre antibalon,1,20261202
 URDIDORA # 03,Hilos sueltos,2,20261202
 URDIDORA # 04,Moña,34,20261202
 URDIDORA # 04,Interferencia entre hilos,30,20261202
