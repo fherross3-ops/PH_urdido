@@ -1,0 +1,8 @@
+orden,id,nro,inicio,maquina,hora_inicio,turno,persona,estilo,hilo,titulo,lote,nro_madeja,metros_a_urdir,metros_producidos,fecha_fin,fecha_fin_hora,fecha,roturas,IRMM
+1,555683,555683,,URDIDORA # 01,,,"Hector, MONTILLA",Victoria 250.,,10,1006,11,,8000,,,20261211,8,2.857
+2,555684,555684,,URDIDORA # 01,,,"Hector, MONTILLA",Victoria 250.,,10,1006,12,,16200,,,20261211,4,0.705
+3,555685,555685,,URDIDORA # 01,,,"Hector, MONTILLA",Victoria 250.,,10,1006,13,,8500,,,20261211,0,0.000
+4,555686,555686,,URDIDORA # 01,,,"Hector, MONTILLA",Victoria 250.,,10,1006,14,,16500,,,20261211,4,0.693
+5,555682,555682,,URDIDORA # 01,,,"Hector, MONTILLA",Victoria 250.,,10,1006,2,,16500,,,20261211,0,0.000
+1,555687,555687,,URDIDORA # 01,,,"Hector, MONTILLA",FASHION OSCURO,,6.55 Urd,4009,6,,3000,,,20261211,2,1.927
+2,555681,555681,,URDIDORA # 01,,,"Hector, MONTILLA",FASHION OSCURO,,6.55 Urd,4009,5,,16200,,,20261211,11,1.962

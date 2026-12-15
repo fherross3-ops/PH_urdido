@@ -1,0 +1,9 @@
+maquina,tipo_rotura,cantidad,fecha
+URDIDORA # 01,Interferencia entre hilos,12,20261211
+URDIDORA # 01,Queso picado interno (OE),4,20261211
+URDIDORA # 01,Hilos sueltos,9,20261211
+URDIDORA # 04,Interferencia entre hilos,7,20261211
+URDIDORA # 04,Queso picado interno (OE),3,20261211
+URDIDORA # 04,Moña,2,20261211
+URDIDORA # 04,Interferencia entre quesos,1,20261211
+URDIDORA # 04,Hilos sueltos,3,20261211
